@@ -25,22 +25,6 @@ An end-to-end analysis of about **99K real e-commerce orders** using **Python, M
 
 ---
 
-## 📊 Dashboard
-
-### Page 1: Executive Leakage
-![Executive leakage](dashboard/screenshots/page1_leakage.png)
-
-### Page 2: Customer Segments
-![Customer segments](dashboard/screenshots/page2_segments.png)
-
-### Page 3: Late Delivery to Churn
-![Late delivery to churn](dashboard/screenshots/page3_late_delivery.png)
-
-### 🚨 Rescue List (High-Value At Risk segment selected)
-![Rescue list](dashboard/screenshots/rescue_list.png)
-
----
-
 ## 🛠️ Tools and Skills
 
 | Tool | How it was used |
